@@ -1,13 +1,27 @@
-# PRODUCTS:
+## Product
 
-Will we follow below url structure?
+Examples 1,
+`http://interiors.hollandandsherry.com/en/product/embroidery/de002-bamboo-trellis`
+`http://interiors.hollandandsherry.com/fr/product/embroidery/de002-bamboo-trellis`
 
-`http://<domain>/en/product/productid`
-`http://<domain>/fr/product/productid`
+Canonical Url For Example 1,
+`<link href=”http://interiors.hollandandsherry.com/en/product/de002-bamboo-trellis/” rel=”canonical” />`
+`Language Annotations For Example 1`
+`<link rel="alternate" hreflang="en" href="http://interiors.hollandandsherry.com/en/product/embroidery/de002-bamboo-trellis" />`
+`<link rel="alternate" hreflang="fr" href="http://interiors.hollandandsherry.com/fr/product/embroidery/de002-bamboo-trellis" />`
 
-OR because search engines crawl URLs.
+## Fabrics 
 
-`/en/category/productid-name-color`
-`interiors.hollandandsherry.com/en/wallcovering/wp7003-abaca-straw`
+	Coming Soon
 
-How will you deal with url canonicalization for different languages?
+## SEO CONTENT
+	Coming Soon
+
+## CSS STRUCTURE
+	Coming Soon
+
+## HTML STRUCTURE
+	Coming Soon
+
+## JAVASCRIPT STRUCTURE
+	Coming Soon
